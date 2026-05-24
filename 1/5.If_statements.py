@@ -1,19 +1,18 @@
-# In Python, an if statement is used to execute a block of code only if a specific condition is met. 
-# It is the most fundamental tool for decision-making and controlling the flow of a program
-# if .. do something elif .. do something else else .. do something else
-import datetime  # Importing the datetime module to work with dates and times
-current_year = datetime.datetime.now().year  # Getting the current year using the datetime module
+# In Python, an if statement executes a block of code only if a condition is met.
+# It is a fundamental control-flow structure: if, elif, else.
+import datetime  # import datetime to work with dates and times
+current_year = datetime.datetime.now().year  # get the current year
 
-age = int(input("Enter your age: "))  # Taking user input for age and converting it to an integer
-if age >= 18:  # Checking if the age is greater than or equal to
-    print("You are an adult.")  # If the condition is true, this line will be executed
-elif age >= 13:  # If the previous condition is false, this condition will be
-    print("You are a teenager.")  # If the condition is true, this line will be executed
-else:  # If all previous conditions are false, this block will be executed
-    print("You are a child.")  # This line will be executed if the age is less than 13
+age = int(input("Enter your age: "))  # take user input for age and convert to int
+if age >= 18:  # check if the age is 18 or older
+    print("You are an adult.")
+elif age >= 13:  # check if the age is at least 13
+    print("You are a teenager.")
+else:  # age below 13
+    print("You are a child.")
 
-birth_year = int(input("Enter your birth year: ")) 
-# Taking user input to check if you are boomer or genz or genalpha  
+birth_year = int(input("Enter your birth year: "))
+# Determine generational cohort based on birth year
 if birth_year < 1946:
     print("You are from the Silent Generation.")
 elif 1946 <= birth_year < 1965:

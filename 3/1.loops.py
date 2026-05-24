@@ -1,5 +1,5 @@
-# For Loops = execute a block of code fixed number of times, iterate over a range, string, sequence 
-# While Loop = execute a block of code as long as specified condition remains true
+# For loops execute a block of code a fixed number of times or iterate over a sequence.
+# While loops execute a block as long as a specified condition remains True.
 
 for x in range(1, 11): # Print 1 to 10 
     print(x)

@@ -1,23 +1,24 @@
-# SHopping Cart Program
+# Shopping cart program: collect food items and their prices, then show the total.
 
 foods = []
 prices = []
 total = 0
 
 while True:
-    food = input("Enter a Food to buy (q to quit):")
+    food = input("Enter a food to buy (q to quit): ")
     if food.lower() == "q":
         break
     else:
-        price = float(input(f"Enter Price of {food}: $"))
+        price = float(input(f"Enter price of {food}: $"))  # get the price for the selected food
         foods.append(food)
         prices.append(price)
 
-print("--Your Cart")
+print("-- Your Cart --")
 
 for food in foods:
-    print(food, end= " ")
+    print(food, end=" ")
 
+# Calculate the total cost.
 for price in prices:
     total = total + price
-print(f"your total is: {total:.2f}")
+print(f"\nYour total is: {total:.2f}")

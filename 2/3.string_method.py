@@ -30,12 +30,13 @@ def list_duplciate(name):
 print("Duplicate characters in your name:", list_duplciate(name))
 
 num = input("Enter your Phone Number:")
-# no dashes in the phone number
+# No dashes allowed in the phone number; count and remove if present
 if "-" in num:
     count = num.count("-")
-    print(" Dashes in you number:", count)
+    print("Dashes in your number:", count)
 
     replace_num = num.replace("-", "")
     print("Phone number without dashes:", replace_num)
-else:    print("No dashes in your phone number.")
+else:
+    print("No dashes in your phone number.")
 print(help(str))

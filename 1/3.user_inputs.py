@@ -1,18 +1,18 @@
-# In Python, the input() function is the primary way to collect data from a user. When called, 
-# it pauses the program and waits for the user to type something and press the "Enter" key.
+# In Python, the input() function collects data from the user and returns it as a string.
+# When called, it pauses the program until the user presses Enter.
 
-input_string = input("Please enter a string: ")  # Collecting a string input from the user
-input_number = input("Please enter a number: ")  # Collecting a number input from
-name = input("What is your name? ")  # Collecting the user's name
-age = input("How old are you? ")  # Collecting the user's age
-#age = age +1  # This will cause an error because age is a string and we cannot add an integer to it. We need to convert age to an integer first.
-age = int(age)  # Converting the age input from string to integer
-age = age + 1  # Now we can add 1 to the age variable without causing an error.
+input_string = input("Please enter a string: ")  # collecting a string input
+input_number = input("Please enter a number: ")  # collecting a number input (as string)
+name = input("What is your name? ")  # collecting the user's name
+age = input("How old are you? ")  # collecting the user's age (string)
+# age = age + 1  # would raise an error because age is a string; convert to int first
+age = int(age)  # convert the age input from string to integer
+age = age + 1  # now we can add 1 to the age value
 
 
-print(f"Hello, {name}! You are {age} years old.")  # Using f-string to display the collected information
-print(f"You entered the string: {input_string}")  # Displaying the string input
-print(f"You entered the number: {input_number}")  # Displaying the number input 
+print(f"Hello, {name}! You are {age} years old.")  # using f-string to display collected information
+print(f"You entered the string: {input_string}")  # displaying the string input
+print(f"You entered the number: {input_number}")  # displaying the number input
 
 # Mad Libs Game
 print("\nLet's play a Mad Libs game!")
@@ -21,8 +21,8 @@ verb = str(input("Enter a verb: "))
 adjective = str(input("Enter an adjective: "))
 adverb = str(input("Enter an adverb: "))
 mad_libs_result = f"The {adjective} {noun} {verb} {adverb}."
-print(mad_libs_result)  # Displaying the result of the Mad Libs game
-# example of Madlab game where the user is prompted to enter a noun, verb, adjective, and adverb, and then the program constructs a sentence using those inputs.
+print(mad_libs_result)  # displaying the result of the Mad Libs game
+# Example: prompt for noun, verb, adjective, adverb and construct a sentence
 # Example input: noun = "Lion", verb = "jumps", adjective = "lazy", adverb = "quickly"
 
 # Calculate Area of a rectangle
@@ -30,4 +30,4 @@ print("\nLet's calculate the area of a rectangle!")
 length = float(input("Enter the length of the rectangle: "))  # Collecting the length input and converting it to float
 width = float(input("Enter the width of the rectangle: "))  # Collecting the width input and converting it to float
 
-area = length * width  # Calculating the area of the rectangle
+area = length * width  # calculating the area of the rectangle

@@ -1,6 +1,6 @@
-# String Indexing - accessing elements of a string using their index    
-# Positive Index - Counting from the start of the string (0, 1, 2, ...)
-# Negative Index - Counting from the end of the string (-1, -2, -3
+# String indexing — access elements of a string by their index.
+# Positive index: count from the start (0, 1, 2, ...).
+# Negative index: count from the end (-1, -2, -3, ...).
 # Example of string indexing
 text = "Hello, World!"
 length = len(text)

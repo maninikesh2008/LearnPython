@@ -1,8 +1,7 @@
-# Logical Operator used to combine two or more conditions. The result is true if at least one of the conditions is true.(check if at least one condition is true)
-
-# AND(and) = check two or more conditions and return true if all conditions are true
-# OR(or) = check two or more conditions and return true if at least one condition is true
-# NOT(not) = check a condition and return true if the condition is false
+# Logical operators combine conditions; the result is a boolean value.
+# AND: returns True if all conditions are True.
+# OR: returns True if at least one condition is True.
+# NOT: negates a condition (True becomes False, and vice versa).
 
 temp = int(input("Enter the temperature: "))
 

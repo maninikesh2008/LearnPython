@@ -1,6 +1,5 @@
-# conditional expression is one-line shortcut for if-else statements (ternary operator)
-# Print or assign a value based on a condition in a single line of code
-# x if condition else y
+# Conditional expression (ternary operator) is a one-line shortcut for if-else.
+# Use to select a value based on a condition: `x if condition else y`.
 while True:
     num = int(input("Enter a number: "))
     result = "Even" if num % 2 == 0 else "Odd"
